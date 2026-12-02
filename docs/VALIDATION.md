@@ -1,0 +1,2 @@
+# Validation record
+Executed in the build environment: `python -m pytest -q` → **6 passed**, 0 failures. Tests cover API workflows, transaction rollback, role enforcement, invalid transitions, rejection handling, and HTML response. The 1,000-T-shirt scenario is a synthetic integration test, not a real manufacturing result. PostgreSQL, Docker, interactive browser behavior and human UAT have not been executed. GitHub Actions configuration is included but has not run.
